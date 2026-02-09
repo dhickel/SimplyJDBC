@@ -1,0 +1,9 @@
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/ComprehensiveSecurityTest.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/GeneratedKeysTest.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/NamedSqlTest.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/PostgresIntegrationTest.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/QueryValueTest.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/ResilienceTest.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/SecurityAndRobustnessTest.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/SjSqliteIntegrationTest.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/test/java/io/mindspice/sjbdc/TypeCoercionTest.java

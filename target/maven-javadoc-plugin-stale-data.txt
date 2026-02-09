@@ -1,0 +1,42 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java:/home/hickelpickle/Code/Java/SimplyRecordDb/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs'
+-docencoding
+'UTF-8'
+-Xdoclint:none
+-doctitle
+'SimplyJDBC 0.3.1 API'
+-use
+-version
+-windowtitle
+'SimplyJDBC 0.3.1 API'
+io.mindspice.sjbdc
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java = 1767036277830
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/generated-sources/annotations = 1770664917520
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/element-list = 1770664921525
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/serialized-form.html = 1770664921541
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/overview-tree.html = 1770664921583
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/allclasses-index.html = 1770664921594
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/allpackages-index.html = 1770664921595
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/module-search-index.js = 1770664921596
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/package-search-index.js = 1770664921596
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/type-search-index.js = 1770664921596
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/member-search-index.js = 1770664921597
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/tag-search-index.js = 1770664921597
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/index-all.html = 1770664921609
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/search.html = 1770664921611
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/index.html = 1770664921612
+/home/hickelpickle/Code/Java/SimplyRecordDb/target/apidocs/help-doc.html = 1770664921614

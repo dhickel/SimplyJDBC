@@ -1,0 +1,16 @@
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/NamedSql.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/NamedSqlTemplate.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/RecordMapper.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/RecordMapperRegistry.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SimplyJDBC.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjAdapter.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjCoercion.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjColumn.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjException.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjLogger.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjMapping.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjNamingStrategy.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjOptions.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjResult.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjScalar.java
+/home/hickelpickle/Code/Java/SimplyRecordDb/src/main/java/io/mindspice/sjbdc/SjValueAdapter.java
