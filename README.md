@@ -64,12 +64,12 @@ try (Connection conn = dataSource.getConnection()) {
 ```
 
 Docs
-- docs/01-introduction.md
-- docs/02-getting-started.md
-- docs/03-core-concepts.md
-- docs/04-mapping.md
-- docs/05-transactions.md
-- docs/06-advanced.md
+- [Introduction](docs/01-introduction.md)
+- [Getting Started](docs/02-getting-started.md)
+- [Core Concepts](docs/03-core-concepts.md)
+- [Mapping](docs/04-mapping.md)
+- [Transactions](docs/05-transactions.md)
+- [Advanced](docs/06-advanced.md)
 
 License
 MIT
